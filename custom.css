@@ -1,0 +1,128 @@
+/* ---------------------------CUSTOM STYLING---------------------------- */
+
+/* Dino Font by Devfolio */
+body {
+  margin: 0;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+@font-face {
+  font-family: 'OnchainDino';
+  src: url('extra/OnchainDino-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.trex-game {
+  max-width: 600px;
+  width: 100%;
+}
+
+.trex-game .runner-container {
+  transition: all 0.3s;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: OnchainDino;
+  text-transform: uppercase;
+  color: #FFFFFF;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.config-box {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  font-family: OnchainDino;
+  text-transform: uppercase;
+  color: #FFFFFF;
+}
+
+.flex-box {
+  display: none;
+}
+
+/* Mobile Screen */
+@media screen and (max-width: 768px) {
+  .flex-box {
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+
+.flex-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.flex-item input {
+  width: 180px;
+}
+
+.onchain-cta {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  margin-top: 32px;
+  margin-bottom: 16px;
+  cursor: pointer;
+}
+
+.onchain-cta:active {
+  scale: 0.95;
+}
+
+.link-section {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+}
+
+a {
+  font-size: 16px;
+  color: #FFFFFF;
+}
+
+a:active {
+  scale: 0.95;
+}
+
+/* ------ GAME CANVAS - NO FILTER BY DEFAULT ----- */
+/* JavaScript will control the invert filter based on score */
+
+.runner-canvas {
+  /* No filter - JavaScript controls this */
+}
+
+/* Disable the inverted class - we control theme via JavaScript */
+.inverted {
+  background-color: transparent !important;
+  filter: none !important;
+}
